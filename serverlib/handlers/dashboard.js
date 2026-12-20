@@ -1,5 +1,5 @@
 import supabase from './db-client.js';
-import { cors, requireUser, fail } from '../serverlib/http.js';
+import { cors, requireUser, fail } from '../http.js';
 import {
   levelProgress,
   tierFor,
@@ -7,7 +7,7 @@ import {
   istDayKey,
   istDate,
   checkAchievements,
-} from '../serverlib/game.js';
+} from '../game.js';
 
 export default async function handler(req, res) {
   cors(res);

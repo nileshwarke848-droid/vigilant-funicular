@@ -1,6 +1,6 @@
 import supabase from './db-client.js';
-import { cors, requireUser, fail, bad } from '../serverlib/http.js';
-import { applyAnswers } from '../serverlib/grading.js';
+import { cors, requireUser, fail, bad } from '../http.js';
+import { applyAnswers } from '../grading.js';
 
 /* Single-answer grading used by Survival mode: one strike and the run ends. */
 export default async function handler(req, res) {

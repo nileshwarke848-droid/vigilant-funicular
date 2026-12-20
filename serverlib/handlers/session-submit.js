@@ -1,6 +1,6 @@
 import supabase from './db-client.js';
-import { cors, requireUser, fail, bad } from '../serverlib/http.js';
-import { applyAnswers } from '../serverlib/grading.js';
+import { cors, requireUser, fail, bad } from '../http.js';
+import { applyAnswers } from '../grading.js';
 
 export default async function handler(req, res) {
   cors(res);

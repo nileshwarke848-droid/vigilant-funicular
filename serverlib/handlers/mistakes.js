@@ -1,5 +1,5 @@
 import supabase from './db-client.js';
-import { cors, requireUser, fail } from '../serverlib/http.js';
+import { cors, requireUser, fail } from '../http.js';
 
 // A question remains in the archive until the student's latest recorded attempt is correct.
 export default async function handler(req, res) {

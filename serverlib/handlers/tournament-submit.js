@@ -1,6 +1,6 @@
 import supabase from './db-client.js';
-import { cors, requireUser, fail, bad } from '../serverlib/http.js';
-import { loadPool, buildSet } from '../serverlib/grading.js';
+import { cors, requireUser, fail, bad } from '../http.js';
+import { loadPool, buildSet } from '../grading.js';
 
 async function advance(tournamentId, roundNumber) {
   const { data: rounds, error } = await supabase.from('tournament_rounds').select('*').eq('tournament_id', tournamentId).eq('round_number', roundNumber);

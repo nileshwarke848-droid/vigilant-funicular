@@ -1,6 +1,6 @@
 import supabase from './db-client.js';
-import { cors, requireUser, fail, bad } from '../serverlib/http.js';
-import { awardXp, istDayKey, istDate } from '../serverlib/game.js';
+import { cors, requireUser, fail, bad } from '../http.js';
+import { awardXp, istDayKey, istDate } from '../game.js';
 
 function dayStartIso() {
   const d = istDate();

@@ -1,5 +1,5 @@
 import supabase from './db-client.js';
-import { cors, fail } from '../serverlib/http.js';
+import { cors, fail } from '../http.js';
 
 export default async function handler(req, res) {
   cors(res);

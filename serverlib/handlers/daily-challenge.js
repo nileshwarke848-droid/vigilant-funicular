@@ -1,9 +1,9 @@
 import { createHash } from 'node:crypto';
 import { randomUUID } from 'node:crypto';
 import supabase from './db-client.js';
-import { cors, requireUser, fail, bad } from '../serverlib/http.js';
-import { istDayKey, publicQuestion } from '../serverlib/game.js';
-import { loadPool } from '../serverlib/grading.js';
+import { cors, requireUser, fail, bad } from '../http.js';
+import { istDayKey, publicQuestion } from '../game.js';
+import { loadPool } from '../grading.js';
 
 function seededOrder(rows, day) {
   return [...rows].sort((a, b) => {

@@ -1,6 +1,6 @@
 import supabase from './db-client.js';
-import { cors, requireUser, fail, bad } from '../serverlib/http.js';
-import { tierFor } from '../serverlib/game.js';
+import { cors, requireUser, fail, bad } from '../http.js';
+import { tierFor } from '../game.js';
 
 const SAFE = 'id, gamer_tag, avatar, rating, xp, level, attempts, correct_answers';
 

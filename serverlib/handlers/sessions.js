@@ -1,8 +1,8 @@
 import { randomUUID } from 'node:crypto';
 import supabase from './db-client.js';
-import { cors, requireUser, fail, bad } from '../serverlib/http.js';
-import { loadPool, recentQuestionIds, buildSet, buildSurvivalSet, buildAdaptiveSet } from '../serverlib/grading.js';
-import { publicQuestion, gradeAnswer } from '../serverlib/game.js';
+import { cors, requireUser, fail, bad } from '../http.js';
+import { loadPool, recentQuestionIds, buildSet, buildSurvivalSet, buildAdaptiveSet } from '../grading.js';
+import { publicQuestion, gradeAnswer } from '../game.js';
 
 export default async function handler(req, res) {
   cors(res);
