@@ -1,6 +1,6 @@
 import supabase from './db-client.js';
-import { cors, requireUser, fail, bad } from '../serverlib/http.js';
-import { gradeAnswer, awardXp, checkAchievements, DIFFICULTY_INDEX } from '../serverlib/game.js';
+import { cors, requireUser, fail, bad } from '../http.js';
+import { gradeAnswer, awardXp, checkAchievements, DIFFICULTY_INDEX } from '../game.js';
 
 function eloDelta(myRating, oppRating, score, k = 32) {
   const expected = 1 / (1 + Math.pow(10, (oppRating - myRating) / 400));

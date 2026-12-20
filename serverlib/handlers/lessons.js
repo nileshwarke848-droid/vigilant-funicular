@@ -1,6 +1,6 @@
 import supabase from './db-client.js';
-import { cors, requireUser, fail, bad } from '../serverlib/http.js';
-import { awardXp } from '../serverlib/game.js';
+import { cors, requireUser, fail, bad } from '../http.js';
+import { awardXp } from '../game.js';
 
 export default async function handler(req, res) {
   cors(res);

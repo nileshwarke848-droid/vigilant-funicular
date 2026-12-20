@@ -1,6 +1,6 @@
 import supabase from './db-client.js';
-import { cors, requireUser, fail } from '../serverlib/http.js';
-import { istWeekKey } from '../serverlib/game.js';
+import { cors, requireUser, fail } from '../http.js';
+import { istWeekKey } from '../game.js';
 
 export default async function handler(req, res) {
   cors(res);

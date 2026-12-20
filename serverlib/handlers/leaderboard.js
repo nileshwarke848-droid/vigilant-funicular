@@ -1,7 +1,7 @@
 import supabase from './db-client.js';
-import { cors, requireUser, fail, bad } from '../serverlib/http.js';
-import { istWeekKey, tierFor } from '../serverlib/game.js';
-import { weeklySkillBoard } from '../serverlib/weekly-score.js';
+import { cors, requireUser, fail, bad } from '../http.js';
+import { istWeekKey, tierFor } from '../game.js';
+import { weeklySkillBoard } from '../weekly-score.js';
 
 const SAFE = 'id, gamer_tag, avatar, rating, xp, level, attempts, correct_answers, created_at';
 const PAGE_SIZE = 25;

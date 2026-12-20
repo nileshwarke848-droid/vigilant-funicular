@@ -1,8 +1,8 @@
 import { randomUUID } from 'node:crypto';
 import supabase from './db-client.js';
-import { cors, requireUser, fail, bad } from '../serverlib/http.js';
-import { loadPool, buildSet } from '../serverlib/grading.js';
-import { publicQuestion, gradeAnswer } from '../serverlib/game.js';
+import { cors, requireUser, fail, bad } from '../http.js';
+import { loadPool, buildSet } from '../grading.js';
+import { publicQuestion, gradeAnswer } from '../game.js';
 
 function makeCode() {
   const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';

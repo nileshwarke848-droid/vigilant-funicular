@@ -1,7 +1,7 @@
 import { randomUUID } from 'node:crypto';
 import supabase from './db-client.js';
-import { cors, requireUser, fail, bad } from '../serverlib/http.js';
-import { loadPool, buildSet } from '../serverlib/grading.js';
+import { cors, requireUser, fail, bad } from '../http.js';
+import { loadPool, buildSet } from '../grading.js';
 
 const ALLOWED_QUESTION_COUNT = new Set([8, 12, 16]);
 const BRACKET_SIZES = new Set([4, 8, 16, 32]);

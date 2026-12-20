@@ -1,6 +1,6 @@
 import supabase from './db-client.js';
-import { cors, requireUser, fail } from '../serverlib/http.js';
-import { tierFor } from '../serverlib/game.js';
+import { cors, requireUser, fail } from '../http.js';
+import { tierFor } from '../game.js';
 
 function quarterFor(now = new Date()) {
   const year = now.getUTCFullYear();

@@ -1,6 +1,6 @@
 import supabase from './db-client.js';
-import { cors, requireUser, fail, bad } from '../serverlib/http.js';
-import { DIFFICULTIES } from '../serverlib/game.js';
+import { cors, requireUser, fail, bad } from '../http.js';
+import { DIFFICULTIES } from '../game.js';
 
 const QTYPES = ['single', 'multi', 'numerical', 'boolean'];
 

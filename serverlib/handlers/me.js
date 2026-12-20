@@ -1,6 +1,6 @@
 import supabase from './db-client.js';
-import { cors, requireUser, fail, bad, sanitizeTag, getProfile } from '../serverlib/http.js';
-import { levelProgress, tierFor } from '../serverlib/game.js';
+import { cors, requireUser, fail, bad, sanitizeTag, getProfile } from '../http.js';
+import { levelProgress, tierFor } from '../game.js';
 
 // Bootstrap admins by verified email. Real RBAC still lives in profiles.is_admin;
 // this only seeds the flag the first time that account signs in.

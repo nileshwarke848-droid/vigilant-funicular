@@ -1,7 +1,7 @@
 import supabase from './db-client.js';
-import { cors, requireUser, fail } from '../serverlib/http.js';
-import { istWeekKey, tierFor, TIERS } from '../serverlib/game.js';
-import { weeklySkillBoard } from '../serverlib/weekly-score.js';
+import { cors, requireUser, fail } from '../http.js';
+import { istWeekKey, tierFor, TIERS } from '../game.js';
+import { weeklySkillBoard } from '../weekly-score.js';
 
 const divisions = { I: 1, II: 2, III: 3, '': 1 };
 const roman = { 1: 'I', 2: 'II', 3: 'III' };
