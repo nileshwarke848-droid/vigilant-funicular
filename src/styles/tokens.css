@@ -1,0 +1,25 @@
+/* Math Arena design tokens — shared by the arena UI and page-level components. */
+:root {
+  color-scheme: dark;
+  --arena-bg: #060814;
+  --arena-panel: #0c1228;
+  --arena-panel-raised: #131c3b;
+  --arena-violet: #8b5cf6;
+  --arena-violet-strong: #7c3aed;
+  --arena-blue: #3b82f6;
+  --arena-cyan: #0ea5e9;
+  --arena-gold: #f5b942;
+  --arena-yellow: #eab308;
+  --arena-green: #10b981;
+  --arena-red: #ef4444;
+  --arena-text: #f5f7ff;
+  --arena-muted: #9aa4c8;
+  --arena-border: rgba(139, 92, 246, .2);
+  --arena-glow-violet: 0 0 30px rgba(124, 58, 237, .16);
+  --arena-glow-blue: 0 0 28px rgba(59, 130, 246, .14);
+}
+
+.tabular-nums { font-variant-numeric: tabular-nums; }
+@media (max-width: 767px) {
+  html, body, #root { max-width: 100%; overflow-x: clip; }
+}
